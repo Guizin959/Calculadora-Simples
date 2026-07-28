@@ -1,0 +1,104 @@
+html, body{
+  margin: 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+#calculator{
+  background-color: rgb(39, 37, 37);
+  padding: 0px 25px 25px 25px;  
+  border-radius: 16px;
+  box-sizing: border-box;
+  border-right: 5px solid rgb(24, 21, 21);
+  border-bottom: 5px solid rgb(24, 21, 21);
+  border-top: 5px solid rgb(63, 64, 65);
+  border-left: 5px solid rgb(63, 64, 65);
+
+  -webkit-app-region: drag;
+}
+
+@font-face {
+  font-family: "Pixelated Font";
+  src: url("assets/HomeVideo-BLG6G.ttf");
+}
+
+p{
+  font-family: "Pixelated Font";
+  color: rgb(35, 37, 22);
+  margin: 0;
+}
+
+#visordiv {
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 20px;
+  min-height: 24px;
+  background-color: rgb(104, 117, 83);
+  border: 5px solid rgb(91, 99, 78);
+}
+
+#buttonsdiv button{
+  font-family: "Pixelated Font";
+  background-color: rgb(56, 55, 55);
+  color: rgb(255, 255, 255);
+
+  height: 45px;
+  border-radius: 5px;
+
+  border-bottom: 2px solid rgb(0, 0, 0);
+  border-right: 2px solid rgb(0, 0, 0);
+  border-left: 2px solid rgb(87, 86, 86);
+  border-top: 2px solid rgb(87, 86, 86);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  -webkit-app-region: no-drag;
+}
+
+#buttonsdiv button:not(#LargeButton){
+  width: 45px;
+}
+
+#buttonsdiv{
+  display: grid;
+  grid-template-columns: repeat(4,45px);
+  gap: 5px;
+
+}
+
+#LargeButton{
+  width: 94px;
+  grid-column: span 2;
+}
+
+#exit, #minim{
+  font-family: "Pixelated Font";
+  background-color: transparent;
+  border: 0px, solid, transparent;
+  margin: 10px;
+  margin-bottom: 20px;
+  color: rgb(239, 239, 241);
+  font-weight: bold;
+  padding: 7px;
+  -webkit-app-region: no-drag;
+  border-radius: 5px;
+}
+
+#exit{
+  margin-left: 0px;
+}
+
+#minim{
+  margin-left: 135px;
+  margin-right: 0;
+}
+
+button:active, button.pressed{
+  transform: scale(0.8);
+}
+
+#exit:hover,#minim:hover, #buttonsdiv button:hover{
+  background-color: rgb(49, 49, 49);
+}
