@@ -40,7 +40,7 @@ Caso queira executar ou modificar o projeto diretamente pelo código-fonte, é n
 Clone o repositório:
 
 ```
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Guizin959/Calculadora-Simples.git
 ```
 Entre na pasta:
 
